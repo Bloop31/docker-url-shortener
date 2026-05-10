@@ -1,4 +1,4 @@
-# 🐳 Docker URL Shortener
+# Docker URL Shortener
 
 A production-style multi-container backend application built to strengthen practical understanding of Docker and containerized architectures.
 
@@ -6,7 +6,7 @@ This project demonstrates how independent services communicate inside a Docker n
 
 ---
 
-# 📌 Overview
+# Overview
 
 The application allows users to shorten URLs through a FastAPI backend while Redis stores the URL mappings. Nginx acts as a reverse proxy in front of the application.
 
@@ -21,7 +21,7 @@ The primary goal of this project is to gain hands-on experience with:
 
 ---
 
-# 🏗️ Architecture
+# Architecture
 
 ```text
                 ┌──────────────────┐
@@ -49,7 +49,7 @@ The primary goal of this project is to gain hands-on experience with:
 
 ---
 
-# ⚙️ Tech Stack
+# Tech Stack
 
 | Technology | Role |
 |------------|------|
@@ -61,7 +61,7 @@ The primary goal of this project is to gain hands-on experience with:
 
 ---
 
-# 📂 Project Structure
+# Project Structure
 
 ```text
 docker-url-shortener/
@@ -81,7 +81,7 @@ docker-url-shortener/
 
 ---
 
-# 🚀 Features
+# Features
 
 - REST API for URL shortening
 - Multi-container Docker architecture
@@ -93,7 +93,7 @@ docker-url-shortener/
 
 ---
 
-# 🐳 Docker Concepts Implemented
+# Docker Concepts Implemented
 
 ## Dockerfile
 Custom image creation for the FastAPI application.
@@ -118,7 +118,7 @@ Each service runs independently in its own environment.
 
 ---
 
-# 🔧 Setup & Installation
+# Setup & Installation
 
 ## 1. Clone Repository
 
@@ -148,9 +148,7 @@ http://localhost
 
 ---
 
-# 📡 API Endpoints
-
----
+# API Endpoints
 
 ## Base Endpoint
 
@@ -210,7 +208,7 @@ http://localhost/abc123
 
 ---
 
-# 🛠️ Useful Docker Commands
+# Useful Docker Commands
 
 ## Build Containers
 
@@ -268,11 +266,11 @@ docker exec -it fastapi_app bash
 
 ---
 
-# 📈 Future Enhancements
+# Future Enhancements
 
 - Real URL redirection
 - PostgreSQL integration
-- Authentication & authorization
+- Authentication and authorization
 - URL analytics dashboard
 - Rate limiting
 - Kubernetes deployment
@@ -281,7 +279,7 @@ docker exec -it fastapi_app bash
 
 ---
 
-# 📚 Learning Outcomes
+# Learning Outcomes
 
 This project helped strengthen understanding of:
 
@@ -296,10 +294,8 @@ This project helped strengthen understanding of:
 
 ---
 
-# 👨‍💻 Author
+# Author
 
-**Prajjit Basu**
+Prajjit Basu
 
-Backend • Docker • FastAPI • Machine Learning
-
----
+Backend Development | Docker | FastAPI | Machine Learning
