@@ -297,5 +297,3 @@ This project helped strengthen understanding of:
 # Author
 
 Prajjit Basu
-
-Backend Development | Docker | FastAPI | Machine Learning
