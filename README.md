@@ -294,6 +294,3 @@ This project helped strengthen understanding of:
 
 ---
 
-# Author
-
-Prajjit Basu
